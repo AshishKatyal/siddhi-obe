@@ -5,6 +5,8 @@ marks sheet and a CO-PO mapping, and produces an Excel report with charts for NB
 Every rule is configurable, with defaults that follow common NBA practice. It runs **offline on your own computer**,
 so student marks never leave your institution.
 
+"Get the Items sheet from your question paper with Pariksha."
+
 ## Install and run
 
 ```bash
