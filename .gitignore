@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+# Never commit real student marks. Keep only the built-in example.
+*.xlsx
+*.csv
